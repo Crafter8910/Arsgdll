@@ -33,6 +33,14 @@
             "percent": 100,
             "hz":  115,
             "enj": 20
+        },
+        {
+          "user": "DerpIsOk", 
+          "link": "https://youtu.be/FxMxZ6C1r08?si=a-USAOQXOTFrCjxu", 
+          "percent": 100, 
+          "hz": 120, 
+          "enj": 20,
+          "date": "2026-11-29T18:00:26.670Z"
         }
     ]
 }
