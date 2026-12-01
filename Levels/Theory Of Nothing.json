@@ -69,12 +69,11 @@
 			"enj": 65
         },
         {
-          "user": "what_a_name1", 
-          "link": "https://drive.google.com/file/d/1r598UNxV3XUFAfAwOZD5TjspV39F-6wP/view?usp=sharing", 
-          "percent": 100, 
-          "hz": 60, 
-          "enj": 90,
-          "date": "2026-12-01T15:45:44.988Z"
+          	"user": "what_a_name1", 
+          	"link": "https://drive.google.com/file/d/1r598UNxV3XUFAfAwOZD5TjspV39F-6wP/view?usp=sharing", 
+          	"percent": 100, 
+          	"hz": 60, 
+          	"enj": 90,
         }
 	]
 }
