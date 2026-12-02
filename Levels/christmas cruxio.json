@@ -1,0 +1,27 @@
+{
+    "codetorchLink": "https://codetorch.net/projects/376186",
+    "name": "christmas cruxio",
+    "author": "sh3lt0n",
+    "creators": ["sh3lt0n"],
+    "verifier": "sh3lt0n",
+    "verification": "https://www.youtube.com/watch?v=ZoKCczCAUQA",
+    "percentToQualify": "67",
+    "demonDifficulty": "Medium Demon",
+    "description": "i verified it yipppy ",
+    "engine": "GDR",
+    "enj": "95/100 bc i died 5 times at ending",
+    "hz": "60",
+    "tags": ["Wave", "Ball", "Ship", "Timings", "Short"],
+    "rating": "2",
+    "date": "2026-12-01T15:59:20.333Z",
+    "records": [
+        {
+          "user": "Semimidgdplayer", 
+          "link": "https://drive.google.com/file/d/1VsWfzmiKgLhZCow5HNvjGIDdauFOdMyl/view?usp=sharing", 
+          "percent": 100, 
+          "hz": 60, 
+          "enj": 78,
+          "date": "2026-12-01T00:31:22.270Z"
+        }
+    ]
+}
