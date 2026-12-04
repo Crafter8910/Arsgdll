@@ -1,8 +1,8 @@
 {
   "codetorchLink": "https://codetorch.net/projects/380228",
   "name": "Filler Name Rebirth",
-  "author": "Chezb0",
-  "creators": ["Chezb0"],
+  "author": "chezb0",
+  "creators": ["chezb0"],
   "verifier": "meow_wet",
   "verification": "https://youtu.be/PxeL8DrHxN0",
   "percentToQualify": "75",
@@ -19,6 +19,14 @@
 			"percent": 100,
 			"hz": 240,
 			"enj": 75
-		}
+		},
+        {
+          "user": "chezb0", 
+          "link": "https://youtu.be/UQO6pu6HC8Y", 
+          "percent": 100, 
+          "hz": 60, 
+          "enj": 100,
+          "date": "2026-12-03T06:40:00.594Z"
+        }
   ] 
 }
