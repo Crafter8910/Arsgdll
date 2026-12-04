@@ -3,20 +3,22 @@
     "name": "Old Level Idea",
     "author": "meow_wet",
     "creators": ["meow_wet"],
-    "verification": "nee",
-    "percentToQualify": "-69",
+	"verifier": "dragonblackX2",
+    "verification": "https://youtu.be/J5Xo7faNNU0?si=Bjk-nee1aSkQ6xNY",
+    "percentToQualify": "56",
 	"demonDifficulty": "Hard Demon",
-    "description": "please speed i need this my level is kinda unverified",
+    "description": "Just the description of the level",
+	"enj": "88",
+	"hz": "240",
     "engine": "GDH",
 	"rating": 3,
     "records": [
         {
-          "user": "meow_wet", 
-          "link": "https://discord.com/channels/1441949351470567487/1441949352208629913/1526711070843207770", 
-          "percent": 56, 
-          "hz": 60, 
-          "enj": 90,
-          "date": "2026-07-14T23:04:00.000Z"
-        }
+			"user": "Semimidgdplayer",
+			"link": "https://drive.google.com/file/d/1EyIthUJgJ9d6cIFirzK126iQ9oGsvppV/view?usp=sharing",
+			"percent": 100,
+			"hz": 120,
+			"enj": 85
+		}
     ]
 }
