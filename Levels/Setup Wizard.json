@@ -1,5 +1,5 @@
 {
-    "id": "1367422445",
+    "id": "1448279653",
     "name": "Setup Wizard",
     "author": "CreativeStegosaur",
     "creators": ["CreativeStegosaur"],
@@ -20,6 +20,13 @@
 			"percent": 100,
 			"hz": 30,
 			"enj": 70
+		}
+        ,{
+			"user": "Semimidgdplayer",
+			"link": "https://drive.google.com/file/d/1VOc3cu9mMCAmE8wqN4Suj-qKuHD5EJAq/view?usp=sharing",
+			"percent": 100,
+			"hz": 30,
+			"enj": 75
 		}
     ]
 }
