@@ -14,5 +14,13 @@
 	"tags": ["Learny", "Memory", "Timings"],
 	"rating": "4",
     "records": [
+        {
+          "user": "busydragon", 
+          "link": "https://www.youtube.com/watch?v=iKsQCImR9Sk", 
+          "percent": 100, 
+          "hz": 30, 
+          "enj": 2,
+          "date": "2026-12-04T23:09:29.128Z"
+        }
     ]
 }
