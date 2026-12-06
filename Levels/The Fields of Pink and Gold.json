@@ -35,6 +35,13 @@
             "percent": 100,
             "hz": 120,
 			"enj": 91
-        }  
+        },
+		{
+			"user": "dragonblackX2",
+            "link": "https://youtu.be/V0LjklQnTIA",
+            "percent": 100,
+            "hz": 240,
+			"enj": 89
+        }    
     ]
 }
