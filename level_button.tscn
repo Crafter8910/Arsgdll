@@ -50,7 +50,7 @@ expand_margin_right = 3.0
 expand_margin_bottom = 6.0
 
 [node name="LevelButton" type="Button" unique_id=957402781 groups=["LevelButton"]]
-custom_minimum_size = Vector2(300, 60)
+custom_minimum_size = Vector2(600, 60)
 anchors_preset = -1
 anchor_left = -0.008
 anchor_top = -0.021000002
@@ -70,66 +70,68 @@ script = ExtResource("1_k6cd2")
 
 [node name="Name" type="Label" parent="." unique_id=667693780]
 layout_mode = 0
-offset_left = 35.400032
-offset_top = 11.399999
-offset_right = 256.0
-offset_bottom = 34.399998
+offset_left = 92.40003
+offset_top = 7.3999977
+offset_right = 504.45456
+offset_bottom = 38.399998
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 2
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 30
 text = "Theory of continuity"
 clip_text = true
 
 [node name="Position" type="Label" parent="." unique_id=447612275]
 layout_mode = 0
-offset_left = 9.0
-offset_top = 6.2
-offset_right = 29.0
-offset_bottom = 64.6
-theme_override_constants/outline_size = 2
-theme_override_font_sizes/font_size = 14
-text = "#1"
+offset_left = 1.0
+offset_top = 10.2
+offset_right = 31.0
+offset_bottom = 68.6
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 35
+text = "#150"
 vertical_alignment = 1
 
 [node name="Author" type="Label" parent="." unique_id=161009795]
 custom_minimum_size = Vector2(220, 0)
 layout_mode = 0
-offset_left = 37.400005
-offset_top = 34.199993
-offset_right = 212.40001
-offset_bottom = 68.0
-theme_override_constants/outline_size = 2
-theme_override_font_sizes/font_size = 15
+offset_left = 93.40001
+offset_top = 42.199993
+offset_right = 501.4546
+offset_bottom = 79.0
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 20
 text = "GWATeam"
 autowrap_mode = 2
 clip_text = true
 
 [node name="Rating" type="Label" parent="." unique_id=98808866]
 layout_mode = 0
-offset_left = 219.40002
-offset_top = 18.799997
-offset_right = 299.40002
-offset_bottom = 38.799995
+offset_left = 508.45456
+offset_top = 16.0
+offset_right = 588.4546
+offset_bottom = 36.0
 theme_override_constants/outline_size = 2
 theme_override_font_sizes/font_size = 20
 text = "legendary"
 horizontal_alignment = 2
 
 [node name="Thumbnail" type="Sprite2D" parent="." unique_id=1387221007]
+modulate = Color(0.41, 0.41, 0.41, 1)
 z_index = -1
-position = Vector2(150.2, 35.2)
-scale = Vector2(0.27278212, 0.27110732)
+position = Vector2(299.455, 32)
+scale = Vector2(0.5, 0.496)
 texture = ExtResource("2_shs6u")
 region_enabled = true
-region_rect = Rect2(0, 0, 1099.979, 210.672)
+region_rect = Rect2(0, 0, 1200, 120)
 script = ExtResource("2_j8bpn")
-Region = Rect2(0, 0, 1100, 210)
+Region = Rect2(0, 25, 1200, 120)
 
 [node name="Percentage" type="Label" parent="." unique_id=363404614]
 layout_mode = 0
-offset_left = 250.93999
-offset_top = 44.04
-offset_right = 293.39984
-offset_bottom = 60.04
+offset_left = 544.4546
+offset_top = 41.0
+offset_right = 586.9144
+offset_bottom = 57.0
 theme_override_constants/outline_size = 2
 theme_override_font_sizes/font_size = 15
 text = "100%"

@@ -15,6 +15,7 @@ var what_is_being_loaded = "List"
 var downloading = ""
 var time= 0
 var downloadedfiles= {}
+var finisheddownloaded = false
 var lists = ["List", "Sgd list", "Unverified list"]
 #Basic functions
 func _process(delta: float) -> void:
@@ -82,6 +83,7 @@ func downloadfiles():
           if result is String:
             result = await download("https://sgdlist.pages.dev/data/" + level.replace(" ", "%20") + ".json")
           downloadedfiles["Levels/" + level.replace("%20", " ")  +".json"] = result
+  finisheddownloaded = true
   loadlist()  
   for listthumbnail in lists:
     var listdata = getdata("res://LoadedData/" + listthumbnail + ".json")
@@ -92,10 +94,13 @@ func downloadfiles():
         if result is String:
           result = await download("https://sgdlist.pages.dev/assets/levels/" + level.replace(" ", "%20") + ".json")
         downloadedfiles["Thumbnails/" + level.replace("%20", " ")  +".png"] = result
-
+  if what_is_being_loaded == "List":
+   loadlist()
 #Loading ui
 func loadlist(filterstring: String = "", filter = false):
   #Loads the list and sets what is being loaded to "list"
+  if not  finisheddownloaded:
+    return
   what_is_being_loaded = "List"
   for child in get_children():
     #print(child)
@@ -140,6 +145,8 @@ func loadlist(filterstring: String = "", filter = false):
   add_child(the_empty_space.instantiate())
 
 func loadleaderboard():
+  if not finisheddownloaded:
+    return
   what_is_being_loaded = "Leaderboard"
   for child in get_children():
     if child.is_in_group("User"):
@@ -157,14 +164,14 @@ func loadleaderboard():
       var calculatedpoints = calculatepoints(listdata.find(i) + 1, point_equation.selected)
       var leveldata = getdata("res://Levels/" + i + ".json")
       if leveldata.has("verifier"):
-        if not users.has(leveldata["verifier"]):
-          users.append(leveldata["verifier"])
+        if not users.has(leveldata["verifier"].to_lower()):
+          users.append(leveldata["verifier"].to_lower())
           userpoints.append(calculatedpoints)
           oldpoints.append(calculatedpoints)
           #print(str(leveldata["verifier"]) + " points - " + str(calculatedpoints))
         else:
-          userpoints[(users.find(leveldata["verifier"]))] += calculatedpoints
-          oldpoints[(users.find(leveldata["verifier"]))] += calculatedpoints
+          userpoints[(users.find(leveldata["verifier"].to_lower()))] += calculatedpoints
+          oldpoints[(users.find(leveldata["verifier"].to_lower()))] += calculatedpoints
         #print(str(leveldata["verifier"]) + " points - " + str(calculatedpoints))
       if leveldata.has("records"):
         for record in leveldata["records"]:
@@ -173,14 +180,14 @@ func loadleaderboard():
           #print(point_equation.selected)
           #print(record["percent"])
           #print(leveldata["percentToQualify"])
-          if not users.has(record["user"]):
-            users.append(record["user"])
+          if not users.has(record["user"].to_lower()):
+            users.append(record["user"].to_lower())
             userpoints.append(calculatedrecordpoints)
             oldpoints.append(calculatedrecordpoints)
 
           else:
-            userpoints[(users.find(record["user"]))] += calculatedrecordpoints
-            oldpoints[(users.find(record["user"]))] += calculatedrecordpoints
+            userpoints[(users.find(record["user"].to_lower()))] += calculatedrecordpoints
+            oldpoints[(users.find(record["user"].to_lower()))] += calculatedrecordpoints
   elif sort_selector.selected == 1:
     for i in listdata:
       var leveldata = getdata("res://Levels/" + i + ".json")
@@ -293,11 +300,11 @@ func loadleveldata(Levelname: String):
   var amountofpeople = 0
   if leveldata.has("enj"):
     amountofpeople += 1
-    totalenj += int(leveldata["enj"])
+    totalenj += clamp(int(leveldata["enj"]), 0, 100)
   if leveldata.has("records"):
     for i in leveldata["records"]:
       if i.has("enj"):
-        totalenj += int(i["enj"])
+        totalenj += clamp(int(i["enj"]), 0, 100)
         amountofpeople += 1
   if amountofpeople > 0:
     leveldesc.get_node("FlowContainer").get_node("Enjoyment").text = "Enjoyment: " + str(int(float(totalenj) / amountofpeople))
@@ -503,12 +510,14 @@ func calculatepoints(position_of_level, equation: int = 1, percentage = 100, min
     elif position_of_level > 55:
       #print(((54.147-(position_of_level+3.2))))
       score = 1.039035131 * ((185.7 * exp(-0.02715 * position_of_level)) + 14.84)
-    elif position_of_level > 35:
+    elif position_of_level > 35:    
       score = 1.0371139743 * ((212.61 * pow(1.036, (1 - position_of_level))) + 25.071)
     elif position_of_level > 20:
+      score=((250 - 83.389) * pow(1.0099685,(2 - position_of_level)) - 31.152) * 1.0371139743
+    elif position_of_level > 3:
       score = ((326.1 * exp(-0.0871 * position_of_level)) + 51.09) * 1.037117142
     else:
-      score = (-18.2899079915 * position_of_level) + 368.2899079915
+      score=(-18.2899079915 * position_of_level) + 368.2899079915
   if percentage < 100:
     #print("percentagescore" + str(snappedf(score * pow(5,  ((percentage - minimumpercent)/(100.0 - minimumpercent))) /10,0.01)))
     return snappedf(score * pow(5, ((percentage - minimumpercent) / (100.0 - minimumpercent))) / 10, 0.01)

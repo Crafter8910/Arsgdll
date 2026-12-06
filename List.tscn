@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://caebunsk72x2s"]
+[gd_scene format=3 uid="uid://bm34ql78f6ipi"]
 
 [ext_resource type="Script" uid="uid://ksvplyc7p33p" path="res://Scripts/List.gd" id="1_phuk8"]
 [ext_resource type="Texture2D" uid="uid://b00k0t64icbxa" path="res://Assets/White Square.png" id="2_phuk8"]
@@ -27,11 +27,11 @@ expand_margin_bottom = 16.0
 [node name="Website" type="Node2D" unique_id=1570408678]
 
 [node name="Scrollbar of List" type="ScrollContainer" parent="." unique_id=1282794861]
-offset_left = 320.0
+offset_left = 293.0
 offset_top = 82.0
-offset_right = 656.6667
-offset_bottom = 427.33334
-scale = Vector2(1.5, 1.5)
+offset_right = 948.3334
+offset_bottom = 790.00006
+scale = Vector2(0.75, 0.75)
 pivot_offset = Vector2(50, 0)
 theme_override_colors/scroll_hint_horizontal_color = Color(0, 0, 0, 0)
 
@@ -43,7 +43,7 @@ theme_override_constants/margin_right = 10
 [node name="List" type="VBoxContainer" parent="Scrollbar of List/MarginContainer" unique_id=548004150 node_paths=PackedStringArray("window", "leveldesc", "point_equation", "list_selector", "sort_selector")]
 custom_minimum_size = Vector2(0, 20)
 layout_mode = 2
-theme_override_constants/separation = 40
+theme_override_constants/separation = 125
 script = ExtResource("1_phuk8")
 window = NodePath("../../../Window")
 leveldesc = NodePath("../../../Window/LevelDescription")
@@ -61,7 +61,7 @@ texture = ExtResource("2_phuk8")
 [node name="Window" type="Window" parent="." unique_id=1360586935]
 oversampling_override = 1.0
 title = "Shattered Cityscape"
-position = Vector2i(0, 36)
+position = Vector2i(25, 45)
 size = Vector2i(1100, 575)
 unresizable = true
 popup_wm_hint = true

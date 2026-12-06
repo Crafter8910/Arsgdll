@@ -37,11 +37,13 @@ theme_override_font_sizes/font_size = 20
 text = "10000"
 
 [node name="CompletedScroll" type="ScrollContainer" parent="." unique_id=282651680]
+custom_minimum_size = Vector2(670, 860)
 layout_mode = 0
 offset_left = 349.0
 offset_top = 140.0
 offset_right = 741.0
 offset_bottom = 549.0
+scale = Vector2(0.5, 0.5)
 
 [node name="MarginContainer" type="MarginContainer" parent="CompletedScroll" unique_id=140127986]
 layout_mode = 2
@@ -52,6 +54,7 @@ layout_mode = 2
 theme_override_constants/separation = 16
 
 [node name="VerifiedScroll" type="ScrollContainer" parent="." unique_id=285573284]
+custom_minimum_size = Vector2(670, 860)
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 0.018000001
@@ -60,6 +63,7 @@ offset_left = 767.0
 offset_top = 140.0
 offset_right = 1077.264
 offset_bottom = 518.432
+scale = Vector2(0.5, 0.5)
 
 [node name="MarginContainer" type="MarginContainer" parent="VerifiedScroll" unique_id=2135600109]
 layout_mode = 2
@@ -70,11 +74,13 @@ layout_mode = 2
 theme_override_constants/separation = 16
 
 [node name="CreatedScroll" type="ScrollContainer" parent="." unique_id=940680166]
+custom_minimum_size = Vector2(670, 860)
 layout_mode = 0
 offset_left = 16.0
 offset_top = 140.0
 offset_right = 350.0
 offset_bottom = 553.0
+scale = Vector2(0.5, 0.5)
 
 [node name="MarginContainer" type="MarginContainer" parent="CreatedScroll" unique_id=2000436999]
 layout_mode = 2

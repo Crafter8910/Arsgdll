@@ -15,12 +15,12 @@
     "rating": "check opinion",
     "date": "2026-11-06T08:07:47.429Z",
     "records": [
-        		{
-			"user": "Semimidgdplayer",
-			"link": "https://drive.google.com/file/d/1zgO7Lv1AXQbjABhecz4Cs7GYCZQDd28W/view?usp=sharing",
-			"percent": 100,
-			"hz": 60,
-			"enj": 60
-		}
+            {
+      "user": "Semimidgdplayer",
+      "link": "https://drive.google.com/file/d/1zgO7Lv1AXQbjABhecz4Cs7GYCZQDd28W/view?usp=sharing",
+      "percent": 100,
+      "hz": 60,
+      "enj": 60
+    }
     ]
 }

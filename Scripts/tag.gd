@@ -13,7 +13,7 @@ func _process(_delta: float) -> void:
     $Description.show()
     $Description.global_position = get_global_mouse_position()
     $Description.global_position.x -= $Description.size.x/10
-    $Description.global_position.y -= 15
+    $Description.global_position.y -= 30
   else:
     $Description.hide()
 

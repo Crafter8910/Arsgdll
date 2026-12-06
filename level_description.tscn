@@ -155,7 +155,7 @@ text = "Enjoyment: 80"
 autowrap_mode = 2
 
 [node name="Difficulty" type="Label" parent="FlowContainer" unique_id=1489507288]
-custom_minimum_size = Vector2(150, 0)
+custom_minimum_size = Vector2(250, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
 text = "Difficulty: Easy Demon"
@@ -187,7 +187,6 @@ custom_minimum_size = Vector2(150, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
 text = "Verifier: thomaslyu"
-autowrap_mode = 2
 
 [node name="Creator" type="Label" parent="FlowContainer" unique_id=1070328856]
 custom_minimum_size = Vector2(400, 0)
@@ -197,7 +196,7 @@ text = "Creators: Takayukihiro"
 autowrap_mode = 2
 
 [node name="Engine" type="Label" parent="FlowContainer" unique_id=1909125088]
-custom_minimum_size = Vector2(150, 0)
+custom_minimum_size = Vector2(250, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
 text = "Engine: GDR"

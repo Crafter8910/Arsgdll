@@ -32,13 +32,13 @@
     "hz": 240, 
     "enj": 75
   },
-		{
-			"user": "Chezb0",
-			"link": "https://youtu.be/2Dhy9nQtNU8",
-			"percent": 100,
-			"hz": 45,
-			"enj": 90
-		}
+    {
+      "user": "Chezb0",
+      "link": "https://youtu.be/2Dhy9nQtNU8",
+      "percent": 100,
+      "hz": 45,
+      "enj": 90
+    }
   
   ] 
 }
