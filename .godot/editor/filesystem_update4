@@ -4,3 +4,6 @@ res://record.tscn
 res://Scripts/List.gd
 res://player_description.tscn
 res://Levels/notion.json
+res://export_presets.cfg
+res://Data/List.json
+res://Levels/Theory Of Continuity.json

@@ -65,7 +65,12 @@ func download(link):
     else:
       print(link + " is not a valid http file")
       return "Not a valid http file"
-      
+func downloadpfps(users: PackedStringArray):
+  for user in users:
+    if !downloadedfiles.contains(user + ".png"):
+      var userdata = await download("https://api.scratch.mit.edu/users/" + user)
+      var pfp = await download(userdata["profile"]["images"]["90x90"])
+      downloadedfiles[user + ".png"] = pfp
 func downloadfiles():
   #Downloades every list and its level data based on what's missing and in the array lists
   var result = await download("https://raw.githubusercontent.com/Crafter8910/Arsgdll/refs/heads/main/Data/TagDescriptions.json")
@@ -76,7 +81,9 @@ func downloadfiles():
     else:
       result = await download("https://raw.githubusercontent.com/Crafter8910/Arsgdll/refs/heads/main/Data/" + list.replace(" ", "%20") + ".json")
     downloadedfiles["LoadedData/" + list.replace("%20", " ") + ".json"]  = result
-    for level in  downloadedfiles["LoadedData/" + list.replace("%20", " ") + ".json"]:
+    print(list)
+    print(await download("https://raw.githubusercontent.com/Crafter8910/Arsgdll/refs/heads/main/Data/" + list.replace(" ", "%20") + ".json"))
+    for level in downloadedfiles["LoadedData/" + list.replace("%20", " ") + ".json"]:
       if not ResourceLoader.exists("res://Levels/" + level + ".json"):
           print("couldnt find " + str(level))
           result = await download("https://raw.githubusercontent.com/Crafter8910/Arsgdll/refs/heads/main/Levels/" + level.replace(" ", "%20") + ".json")
@@ -147,12 +154,6 @@ func loadlist(filterstring: String = "", filter = false):
 func loadleaderboard():
   if not finisheddownloaded:
     return
-  what_is_being_loaded = "Leaderboard"
-  for child in get_children():
-    if child.is_in_group("User"):
-      child.queue_free()
-    elif child.is_in_group("LevelButton"):
-      child.hide()
 
   var listdata = getlistdata()
   var users = []
@@ -199,6 +200,14 @@ func loadleaderboard():
         else:
           userpoints[(users.find(creator))] += int(leveldata["rating"])
           oldpoints[(users.find(creator))] += int(leveldata["rating"])
+  await downloadpfps(users)
+  what_is_being_loaded = "Leaderboard"
+  for child in get_children():
+    if child.is_in_group("User"):
+      child.queue_free()
+    elif child.is_in_group("LevelButton"):
+      child.hide()
+
   #oldpoints = userpoints
   sortedpoints = sort(userpoints)
   #print(oldpoints)
@@ -210,6 +219,7 @@ func loadleaderboard():
     user.points = points
     user.place = sortedpoints.find(points) + 1
     users.remove_at(oldpoints.find(points))
+    user.icon = downloadedfiles[user + ".png"]
     oldpoints.remove_at(oldpoints.find(points))
     user.add_to_group("Leaderboard")
     add_child(user)
