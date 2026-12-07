@@ -1,14 +1,25 @@
 {
-	"id": "1334369919",
-    "name": "Life Letters",
-    "author": "meow_wet",
-    "creators": ["meow_wet"],
-    "verification": "https://www.youtube.com/watch?v=j1ELgMkYSIs",
-    "percentToQualify": "100",
+    "id":1005303497 
+    "name": "life letters",
+    "author": "Meow_Wet",
+    "creators": ["Meow_Wet"],
+    "verifier": "Compsognathus3",
+    "percentToQualify": 67,
+    "verification": "https://www.youtube.com/watch?v=ra0iyzRcLj8",
 	"demonDifficulty": "Insane Demon",
+    "description": "this was intended to be finished in time for halloween, but i really have no time or motivation to work on this level anymore, it's in a somewhat playable state as-is but the last part of the level is a comical difficulty spike.",
+    "hz": 240,
     "engine": "GDI",
-	"description": "this was intended to be finished in time for halloween, but i really have no time or motivation to work on this level anymore, it's in a somewhat playable state as-is but the last part of the level is a comical difficulty spike.",
+    "tags": ["Overall", "XL", "Chokepoints", "Ship", "Cube"],
 	"rating": 3,
+	"enj": 80,
     "records": [
+		{
+            "user": "compsognathus3",
+            "link": "https://www.youtube.com/watch?v=ra0iyzRcLj8",
+            "percent": 100,
+            "hz": 240,
+			"enj": 80
+		}
     ] 
 }
