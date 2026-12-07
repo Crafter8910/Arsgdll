@@ -10,40 +10,40 @@ grow_vertical = 2
 
 [node name="Name" type="Label" parent="." unique_id=1730607671]
 layout_mode = 0
-offset_left = 263.0
-offset_top = 6.0
-offset_right = 483.0
-offset_bottom = 47.875
-theme_override_font_sizes/font_size = 30
+offset_left = 727.0
+offset_top = 88.0
+offset_right = 1213.0
+offset_bottom = 168.0
+theme_override_font_sizes/font_size = 80
 text = "CaptainFireball"
 
 [node name="Place" type="Label" parent="." unique_id=1742251725]
 layout_mode = 0
-offset_left = 173.0
-offset_top = 5.0
-offset_right = 262.0
-offset_bottom = 46.875
-theme_override_font_sizes/font_size = 30
+offset_left = 143.0
+offset_top = 58.0
+offset_right = 270.0
+offset_bottom = 209.0
+theme_override_font_sizes/font_size = 150
 text = "#1"
 horizontal_alignment = 1
 
 [node name="Points" type="Label" parent="." unique_id=2013389848]
 layout_mode = 0
-offset_left = 265.0
-offset_top = 54.0
-offset_right = 363.0
-offset_bottom = 81.916664
-theme_override_font_sizes/font_size = 20
+offset_left = 1444.0
+offset_top = 80.0
+offset_right = 1718.0
+offset_bottom = 180.0
+theme_override_font_sizes/font_size = 100
 text = "10000"
 
 [node name="CompletedScroll" type="ScrollContainer" parent="." unique_id=282651680]
 custom_minimum_size = Vector2(670, 860)
 layout_mode = 0
-offset_left = 349.0
-offset_top = 140.0
-offset_right = 741.0
-offset_bottom = 549.0
-scale = Vector2(0.5, 0.5)
+offset_left = 662.0
+offset_top = 340.0
+offset_right = 1332.0
+offset_bottom = 1213.7499
+scale = Vector2(0.8, 0.8)
 
 [node name="MarginContainer" type="MarginContainer" parent="CompletedScroll" unique_id=140127986]
 layout_mode = 2
@@ -59,11 +59,11 @@ layout_mode = 1
 anchors_preset = -1
 anchor_right = 0.018000001
 anchor_bottom = 0.041
-offset_left = 767.0
-offset_top = 140.0
-offset_right = 1077.264
-offset_bottom = 518.432
-scale = Vector2(0.5, 0.5)
+offset_left = 1317.0
+offset_top = 340.0
+offset_right = 1952.44
+offset_bottom = 1155.72
+scale = Vector2(0.8, 0.8)
 
 [node name="MarginContainer" type="MarginContainer" parent="VerifiedScroll" unique_id=2135600109]
 layout_mode = 2
@@ -76,11 +76,11 @@ theme_override_constants/separation = 16
 [node name="CreatedScroll" type="ScrollContainer" parent="." unique_id=940680166]
 custom_minimum_size = Vector2(670, 860)
 layout_mode = 0
-offset_left = 16.0
-offset_top = 140.0
-offset_right = 350.0
-offset_bottom = 553.0
-scale = Vector2(0.5, 0.5)
+offset_left = 133.0
+offset_top = 340.0
+offset_right = 803.0
+offset_bottom = 1238.7499
+scale = Vector2(0.8, 0.8)
 
 [node name="MarginContainer" type="MarginContainer" parent="CreatedScroll" unique_id=2000436999]
 layout_mode = 2
@@ -90,32 +90,28 @@ theme_override_constants/margin_left = 8
 layout_mode = 2
 theme_override_constants/separation = 16
 
-[node name="CompletedLabel" type="Label" parent="." unique_id=1252064220]
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=917976365]
 layout_mode = 0
-offset_left = 349.0
-offset_top = 86.0
-offset_right = 733.0
-offset_bottom = 141.83333
-theme_override_font_sizes/font_size = 40
-text = "Completed(infinity):"
-horizontal_alignment = 1
+offset_left = 131.0
+offset_top = 240.0
+offset_right = 1821.0
+offset_bottom = 328.0
+theme_override_constants/separation = 150
 
-[node name="CreatedLabel" type="Label" parent="." unique_id=1465558807]
-layout_mode = 0
-offset_left = 16.0
-offset_top = 85.0
-offset_right = 251.0
-offset_bottom = 140.83333
-theme_override_font_sizes/font_size = 40
+[node name="CreatedLabel" type="Label" parent="HBoxContainer" unique_id=1465558807]
+layout_mode = 2
+theme_override_font_sizes/font_size = 75
 text = "Created(50):"
 horizontal_alignment = 1
 
-[node name="VerifiedLabel" type="Label" parent="." unique_id=612896232]
-layout_mode = 0
-offset_left = 767.0
-offset_top = 87.0
-offset_right = 990.0
-offset_bottom = 142.83333
-theme_override_font_sizes/font_size = 40
+[node name="CompletedLabel" type="Label" parent="HBoxContainer" unique_id=1252064220]
+layout_mode = 2
+theme_override_font_sizes/font_size = 75
+text = "Completed(infinity):"
+horizontal_alignment = 1
+
+[node name="VerifiedLabel" type="Label" parent="HBoxContainer" unique_id=612896232]
+layout_mode = 2
+theme_override_font_sizes/font_size = 75
 text = "Verified(-5):"
 horizontal_alignment = 1

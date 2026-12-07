@@ -363,7 +363,8 @@ func loadleveldata(Levelname: String):
     if leveldata.has("enj"):
       record.text += " - enj: " + str(int(leveldata["enj"]))
     record.link = leveldata["verification"]
-    record.position = Vector2(452, -45)
+    record.position = Vector2(426, -45)
+    record.scale = Vector2(0.75,0.75)
     leveldesc.add_child(record)
     leveldesc.get_node("FlowContainer").get_node("Verifier").text = "Verifier: " + str(leveldata["verifier"])
   else:
@@ -382,6 +383,7 @@ func loaduser(user: String, points: float, place: int):
   #Loads the user base don its data
   window.popup()
   window.get_node("LevelDescription").hide()
+  window.title = user
   window.get_node("PlayerDescription").show()
   var playerdesc = window.get_node("PlayerDescription")
 
@@ -397,13 +399,14 @@ func loaduser(user: String, points: float, place: int):
       child.queue_free()
   for child in playerdesc.get_node("CreatedScroll").get_node("MarginContainer").get_node("Created").get_children():
       child.queue_free()
+      
   playerdesc.get_node("Name").text = user
   playerdesc.get_node("Points").text = str(points)
   playerdesc.get_node("Place").text = "#" + str(place)
   for i in list:
     var leveldata = getdata("res://Levels/" + i + ".json")
     if leveldata.has("verifier"):
-      if leveldata["verifier"] == user:
+      if leveldata["verifier"].to_lower() == user:
         var level = preload("res://level_button.tscn").instantiate()
         verifiedlevels += 1
         level.get_node("Name").text = str(i)
@@ -426,7 +429,7 @@ func loaduser(user: String, points: float, place: int):
     if leveldata.has("records"):
       for record in leveldata["records"]:
         #Loads the records idk what to say
-        if record["user"] == user:
+        if record["user"].to_lower() == user:
           var level = preload("res://level_button.tscn").instantiate()
           completedlevels += 1
           level.get_node("Name").text = str(i)
@@ -445,7 +448,7 @@ func loaduser(user: String, points: float, place: int):
           playerdesc.get_node("CompletedScroll").get_node("MarginContainer").get_node("Completed").add_child(level)
       
     for creator in leveldata["creators"]:
-      if creator == user:
+      if creator.to_lower() == user:
         var level = preload("res://level_button.tscn").instantiate()
         createdlevels += 1
         level.get_node("Name").text = str(i)
@@ -464,9 +467,9 @@ func loaduser(user: String, points: float, place: int):
   playerdesc.get_node("CreatedScroll").get_node("MarginContainer").get_node("Created").add_child(preload("res://the_empty_space.tscn").instantiate())
   playerdesc.get_node("VerifiedScroll").get_node("MarginContainer").get_node("Verified").add_child(preload("res://the_empty_space.tscn").instantiate())
   playerdesc.get_node("CompletedScroll").get_node("MarginContainer").get_node("Completed").add_child(preload("res://the_empty_space.tscn").instantiate())
-  playerdesc.get_node("CreatedLabel").text = "Created (" + str(createdlevels) + "):"
-  playerdesc.get_node("VerifiedLabel").text = "Verified (" + str(verifiedlevels) + "):"
-  playerdesc.get_node("CompletedLabel").text = "Completed (" + str(completedlevels) + "):"
+  playerdesc.get_node("HBoxContainer").get_node("CreatedLabel").text = "Created (" + str(createdlevels) + "):"
+  playerdesc.get_node("HBoxContainer").get_node("VerifiedLabel").text = "Verified (" + str(verifiedlevels) + "):"
+  playerdesc.get_node("HBoxContainer").get_node("CompletedLabel").text = "Completed (" + str(completedlevels) + "):"
   #Sets the header text
 
 @warning_ignore("unused_parameter")

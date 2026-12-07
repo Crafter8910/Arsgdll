@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="All rated scratch geometry dash levels list"
-run/main_scene="uid://caebunsk72x2s"
+run/main_scene="uid://bm34ql78f6ipi"
 config/features=PackedStringArray("4.7")
 boot_splash/image="uid://ncv25oc5waos"
 config/icon="uid://d0pa0q23qmqws"
@@ -20,6 +20,9 @@ config/image=""
 
 [display]
 
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/mode=2
 window/stretch/mode="canvas_items"
 
 [dotnet]
