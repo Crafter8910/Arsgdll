@@ -29,18 +29,18 @@
 			"enj": "i hate this level so much bro i cant even describe it"
 		},
 		{
-			"user": "ballgoballing (again)",
-			"link": "https://youtu.be/AIhUeuNTwZw",
-			"percent": 32.4,
-			"hz": 60,
-			"enj": 100
-		},
-		{
 			"user": "compsognathus3",
 			"link": "https://drive.google.com/file/d/1orxLLaz4PiiDdjVnm09TV3YOHq0sTe1T/view?usp=sharing",
 			"percent": 87,
 			"hz": 60,
 			"enj": 100
+		},
+		{
+			"user": "Semimidgdplayer",
+			"link": "https://youtu.be/tdoO-Wh0Z10",
+			"percent": 100,
+			"hz": 60,
+			"enj": 17
 		}
     ]
 }
