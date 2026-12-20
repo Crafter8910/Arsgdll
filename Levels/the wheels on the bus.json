@@ -14,6 +14,12 @@
 	"enj": 31,
 	"hz": 30,
     "rating": 0,
-    "records": [
+    "records": [{
+            "user": "meow_wet",
+            "link": "https://youtu.be/9XVQSVvtrpI",
+            "percent": 100,
+            "hz": 30,
+            "enj": 40
+        }
     ] 
 }
