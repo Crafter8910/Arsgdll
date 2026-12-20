@@ -68,13 +68,18 @@
             "percent": 100,
             "hz": 120,
 			"enj": 65
-        },
-		{
+        },{
             "user": "Semimidgdplayer",
             "link": "https://drive.google.com/file/d/1Pfmz2NGT8JtCsEVh1b9tGVjbEILio23q/view?usp=sharing",
             "percent": 100,
             "hz": 240,
 			"enj": 80
+        },{
+            "user": "TheFjord",
+            "link": "https://youtu.be/2B2wp1kO2KM",
+            "percent": 100,
+            "hz": 60,
+			"enj": 82
         }
     ]
 }
