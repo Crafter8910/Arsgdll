@@ -1,0 +1,25 @@
+{
+    "id": "909128387",
+    "name": "Dream Flower",
+    "author": " _graser10",
+    "creators": [" _graser10"],
+    "verifier": "_graser10",
+    "verification": "https://www.youtube.com/watch?v=LfRF7WtLd98",
+    "percentToQualify": "67",
+    "demonDifficulty": "Hard Demon",
+    "description": "If you beat this level, please make sure to post it on youtube and state it in the comments as I want this to be a serious level with a serious victor list.",
+    "engine": "CFB",
+    "tags": ["Cube", "Wave", "Ball", "Long", "Chokepoints"],
+    "hz": 30,
+    "rating": 2,
+    "records": [
+        {
+            "user": "meow_wet",
+            "link": "https://www.youtube.com/watch?v=THkcAoZrXec",
+            "percent": 100,
+            "hz": 30,
+            "enj": 95
+        }
+
+    ]
+}
