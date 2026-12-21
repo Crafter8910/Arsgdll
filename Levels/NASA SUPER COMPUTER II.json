@@ -1,9 +1,9 @@
 {
-  "scratchtorchLink": "https://www.mediafire.com/file/edlx4g0b69c8fea/NASA_SUPER_COMPUTER_2.gdhlvl/file",
+  "itchLink": "https://www.mediafire.com/file/edlx4g0b69c8fea/NASA_SUPER_COMPUTER_2.gdhlvl/file",
   "name": "NASA SUPER COMPUTER II",
-  "author": "floridianperson",
-  "creators": ["floridianperson"],
-  "verifier": "floridianperson",
+  "author": "meow_wet",
+  "creators": ["meow_wet"],
+  "verifier": "meow_wet",
   "verification": "https://www.youtube.com/watch?v=cPw5vDmX5mA",
   "percentToQualify": "50",
   "demonDifficulty": "Medium Demon",
@@ -14,7 +14,14 @@
   "tags": ["Memory", "Laggy", "Wave", "What is this 😭"],
   "rating": "0",
   "records": [
+  
   {
+    "user": "Semimidgdplayer",
+    "link": "hhttps://drive.google.com/file/d/12NsrV8hN_06znd6pUunfi8_U7tF-U0k6/view?usp=sharing",
+    "percent": 100,
+    "hz": 120,
+    "enj": -7
   }
+  
   ]
 }
