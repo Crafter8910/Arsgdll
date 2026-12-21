@@ -3,7 +3,7 @@
     "name": "Setup Wizard",
     "author": "CreativeStegosaur",
     "creators": ["CreativeStegosaur"],
-    "verifier": "ballgoballing",
+    "verifier": "Semimidgdplayer",
     "verification": "https://youtu.be/hAIAOMVm5O8",
     "percentToQualify": "69",
     "demonDifficulty": "Easy Demon",
@@ -11,22 +11,8 @@
     "engine": "Spooky Dash",
 	"tags": ["Ship", "Cube", "Dreamcore", "Timings"],
 	"hz": 30,
-    "enj": 80,
+    "enj": 73,
     "rating": 2,
     "records": [
-		{
-			"user": "Wallyboom2010",
-			"link": "https://www.youtube.com/watch?v=6Jj-X-20J8s",
-			"percent": 100,
-			"hz": 30,
-			"enj": 70
-		}
-        ,{
-			"user": "Semimidgdplayer",
-			"link": "https://drive.google.com/file/d/1VOc3cu9mMCAmE8wqN4Suj-qKuHD5EJAq/view?usp=sharing",
-			"percent": 100,
-			"hz": 30,
-			"enj": 75
-		}
     ]
 }

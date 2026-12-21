@@ -80,7 +80,13 @@
           	"link": "https://drive.google.com/file/d/1QVQHkI06htD3HiJrdBahaBDKFlxnt7Y2/view?usp=sharing", 
           	"percent": 100, 
           	"hz": 60, 
-          	"enj": 58,
+          	"enj": 58
+        },{
+            "user": "TheFjord",
+            "link": "https://youtu.be/gpi7yJxVeGE",
+            "percent": 100,
+            "hz": 60,
+            "enj": 70
         }
 	]
 }
