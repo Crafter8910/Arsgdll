@@ -87,7 +87,7 @@ func downloadfiles():
     print(list)
     print(await download("https://raw.githubusercontent.com/Crafter8910/Arsgdll/refs/heads/main/Data/" + list.replace(" ", "%20") + ".json"))
     for level in downloadedfiles["LoadedData/" + list.replace("%20", " ") + ".json"]:
-      if not ResourceLoader.exists("res://Levels/" + level + ".json") and not downloadedfiles.has["Levels/" + level + ".json"]:
+      if not ResourceLoader.exists("res://Levels/" + level + ".json") and not "Levels/" + level + ".json" in downloadedfiles:
           print("couldnt find " + str(level))
           result = await download("https://raw.githubusercontent.com/Crafter8910/Arsgdll/refs/heads/main/Levels/" + level.replace(" ", "%20") + ".json")
           if result is String:
@@ -99,7 +99,7 @@ func downloadfiles():
     var listdata = getdata("res://LoadedData/" + listthumbnail + ".json")
     for level in listdata:
       print(level)
-      if not ResourceLoader.exists("res://Thumbnails/" + level + ".png") and not downloadedfiles.has["Thumbnails/" + level + ".png"]:
+      if not ResourceLoader.exists("res://Thumbnails/" + level + ".png") and not "Thumbnails/" + level + ".png" in downloadedfiles:
         result = await download("https://raw.githubusercontent.com/Crafter8910/Arsgdll/main/Thumbnails/" + level.replace(" ", "%20") + ".png")
         if result is String:
           result = await download("https://sgdlist.pages.dev/assets/levels/" + level.replace(" ", "%20") + ".json")

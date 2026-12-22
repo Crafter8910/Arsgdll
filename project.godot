@@ -12,7 +12,7 @@ config_version=5
 
 config/name="All rated scratch geometry dash levels list"
 run/main_scene="uid://bm34ql78f6ipi"
-config/features=PackedStringArray("4.7")
+config/features=PackedStringArray("4.8")
 boot_splash/image="uid://ncv25oc5waos"
 config/icon="uid://d0pa0q23qmqws"
 boot_splash/stretch/mode="canvas_items"
@@ -39,6 +39,7 @@ User=""
 [gui]
 
 theme/default_font_multichannel_signed_distance_field=true
+fonts/compatibility/msdf_legacy_scaling=true
 theme/custom_font="uid://byuwky5txc8rl"
 
 [importer_defaults]
