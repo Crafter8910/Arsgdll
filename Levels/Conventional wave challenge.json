@@ -15,41 +15,41 @@
   "rating": 1,
   "records": [
   {
-    "user": "C257H383N65O77S6",
-    "link": "https://www.mediafire.com/file/b1rv6xdqeypdg31/Conventional_Wave_100.mp4/file",
-    "percent": 100,
-    "hz": 60,
-    "enj": 70
+	"user": "C257H383N65O77S6",
+	"link": "https://www.mediafire.com/file/b1rv6xdqeypdg31/Conventional_Wave_100.mp4/file",
+	"percent": 100,
+	"hz": 60,
+	"enj": 70
   },
   {
-    "user": "Wallyboom2010",
-    "link": "https://www.youtube.com/watch?v=6Jj-X-20J8s",
-    "percent": 100,
-    "hz": 60,
-    "enj": 85
+	"user": "Wallyboom2010",
+	"link": "https://www.youtube.com/watch?v=6Jj-X-20J8s",
+	"percent": 100,
+	"hz": 60,
+	"enj": 85
   },
   {
-    "user": "what_a_name1", 
-    "link": "https://drive.google.com/file/d/1h_tJm53PAsKStl_4tT5Yx-0_JFbdphgy/view?usp=sharing", 
-    "percent": 100, 
-    "hz": 60, 
-    "enj": 0,
-    "date": "2026-10-21T15:41:28.033Z"
+	"user": "what_a_name1", 
+	"link": "https://drive.google.com/file/d/1h_tJm53PAsKStl_4tT5Yx-0_JFbdphgy/view?usp=sharing", 
+	"percent": 100, 
+	"hz": 60, 
+	"enj": 0,
+	"date": "2026-10-21T15:41:28.033Z"
   },
   {
-    "user": "DerpIsOk", 
-    "link": "https://youtu.be/IccDjoYp3BY", 
-    "percent": 100, 
-    "hz": 120, 
-    "enj": 100,
-    "date": "2026-11-30T15:23:12.629Z"
+	"user": "DerpIsOk", 
+	"link": "https://youtu.be/IccDjoYp3BY", 
+	"percent": 100, 
+	"hz": 120, 
+	"enj": 100,
+	"date": "2026-11-30T15:23:12.629Z"
   },
   {
-    "user": "fol_der", 
-    "link": "https://www.youtube.com/watch?v=Mq0Qdh-zdJk", 
-    "percent": 100, 
-    "hz": 120, 
-    "enj": 90,
+	"user": "fol_der", 
+	"link": "https://www.youtube.com/watch?v=Mq0Qdh-zdJk", 
+	"percent": 100, 
+	"hz": 120, 
+	"enj": 90,
   }
   ] 
 }

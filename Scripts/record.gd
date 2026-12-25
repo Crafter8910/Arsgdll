@@ -13,7 +13,7 @@ func _process(_delta: float) -> void:
 
 func _on_pressed() -> void:
   if OS.get_name() == "HTML5":
-    JavaScriptBridge.eval("window.location.href='%s'" %link) 
+     JavaScriptBridge.eval("window.location.href='%s'" %link) 
   else:
     OS.shell_open("%s" % link) 
  #Redirects to the link of the record (defined in list.json)

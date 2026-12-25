@@ -1,33 +1,33 @@
 {
   "itchLink": "https://c0ders0110.itch.io/notion-verified-version",
-    "name": "Notion",
-    "author": "gooomboo",
-    "creators": ["gooomboo"],
-    "verifier": "C0DERS0110",
-    "verification": "https://www.youtube.com/watch?v=0ievBJ8qIxc",
-    "percentToQualify": "67",
-    "description": "the original description was boring so wallyboom is the goat alright",
+	"name": "Notion",
+	"author": "gooomboo",
+	"creators": ["gooomboo"],
+	"verifier": "C0DERS0110",
+	"verification": "https://www.youtube.com/watch?v=0ievBJ8qIxc",
+	"percentToQualify": "67",
+	"description": "the original description was boring so wallyboom is the goat alright",
   "demonDifficulty": "Insane Demon",
   "tags": ["Wave", "Chokepoints", "Timings", "Flow"],
-    "engine": "GDR",
+	"engine": "GDR",
   "enj": 100,
   "rating": 1,
-    "records": [
-        {
-          "user": "RandomAmerican7", 
-          "link": "https://drive.google.com/file/d/1DDVehozugOHXayV4GiJ79uPd0_HNjD0n/view?usp=sharing", 
-          "percent": 100, 
-          "hz": 60, 
-          "enj": 59,
-          "date": "2026-11-23T03:29:34.897Z"
-        },
-        {
-          "user": "Semimidgdplayer", 
-          "link": "https://drive.google.com/file/d/1DDVehozugOHXayV4GiJ79uPd0_HNjD0n/view?usp=sharing", 
-          "percent": 100, 
-          "hz": 120, 
-          "enj": 67,
-          "date": "2026-11-26T03:29:34.897Z"
-        }
-    ]
+	"records": [
+		{
+		  "user": "RandomAmerican7", 
+		  "link": "https://drive.google.com/file/d/1DDVehozugOHXayV4GiJ79uPd0_HNjD0n/view?usp=sharing", 
+		  "percent": 100, 
+		  "hz": 60, 
+		  "enj": 59,
+		  "date": "2026-11-23T03:29:34.897Z"
+		},
+		{
+		  "user": "Semimidgdplayer", 
+		  "link": "https://drive.google.com/file/d/1DDVehozugOHXayV4GiJ79uPd0_HNjD0n/view?usp=sharing", 
+		  "percent": 100, 
+		  "hz": 120, 
+		  "enj": 67,
+		  "date": "2026-11-26T03:29:34.897Z"
+		}
+	]
 }

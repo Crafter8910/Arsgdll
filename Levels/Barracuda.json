@@ -14,34 +14,34 @@
   "rating": 1,
   "records": [
   {
-    "user": "Wallyboom2010",
-    "link": "https://youtu.be/o3dv_gvMcpY?t=248",
-    "percent": 100,
-    "hz": 120,
-    "enj": 85
+	"user": "Wallyboom2010",
+	"link": "https://youtu.be/o3dv_gvMcpY?t=248",
+	"percent": 100,
+	"hz": 120,
+	"enj": 85
   },
   {
-    "user": "Captinfireball",
-    "link": "https://youtu.be/MIaKkIyd7Ms",
-    "percent": 100,
-    "hz": 110,
-    "enj": 80
+	"user": "Captinfireball",
+	"link": "https://youtu.be/MIaKkIyd7Ms",
+	"percent": 100,
+	"hz": 110,
+	"enj": 80
   },
   {
-    "user": "RandomAmerican7", 
-    "link": "https://youtu.be/hAUnrSVH-3U?si=NUa-kFDXMNJ5iFl8", 
-    "percent": 100, 
-    "hz": 240, 
-    "enj": 0,
-    "date": "2026-10-03T20:38:05.265Z"
+	"user": "RandomAmerican7", 
+	"link": "https://youtu.be/hAUnrSVH-3U?si=NUa-kFDXMNJ5iFl8", 
+	"percent": 100, 
+	"hz": 240, 
+	"enj": 0,
+	"date": "2026-10-03T20:38:05.265Z"
   },
   {
-    "user": "Semimidgdplayer", 
-    "link": "https://drive.google.com/file/d/1PgA6o75n2Vvr98jSllDRxgHNXgJTBQsG/view?usp=sharing", 
-    "percent": 100, 
-    "hz": 110, 
-    "enj": 70,
-    "date": "2026-11-26T20:38:05.265Z"
+	"user": "Semimidgdplayer", 
+	"link": "https://drive.google.com/file/d/1PgA6o75n2Vvr98jSllDRxgHNXgJTBQsG/view?usp=sharing", 
+	"percent": 100, 
+	"hz": 110, 
+	"enj": 70,
+	"date": "2026-11-26T20:38:05.265Z"
   }
   ]
 }

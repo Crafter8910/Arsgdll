@@ -24,13 +24,13 @@ func _process(delta: float) -> void:
     add_theme_constant_override("separation", 10)
   elif what_is_being_loaded == "Leaderboard":
     add_theme_constant_override("separation", 10)
-  
+
 
 func _ready() -> void:
-  
-  downloadfiles() 
+
+  downloadfiles()
     #pass
- 
+
   #for i in range(150):
   #	print("test")
   #	print("Position: " + str(i+1) + " Points: "+ str(calculatepoints(i+1, 2)))
@@ -49,7 +49,7 @@ func download(link):
     remove_child(http)
     if link.contains("json"):
       return JSON.parse_string(completed[3].get_string_from_utf8())
-    elif link.contains("png") or link.contains("jpg") or link.contains("webp"): 
+    elif link.contains("png") or link.contains("jpg") or link.contains("webp"):
       var image = Image.new()
       var err
       if link.contains("png"):
@@ -94,7 +94,7 @@ func downloadfiles():
             result = await download("https://sgdlist.pages.dev/data/" + level.replace(" ", "%20") + ".json")
           downloadedfiles["Levels/" + level.replace("%20", " ")  +".json"] = result
   finisheddownloaded = true
-  loadlist()  
+  loadlist()
   for listthumbnail in lists:
     var listdata = getdata("res://LoadedData/" + listthumbnail + ".json")
     for level in listdata:
@@ -121,18 +121,18 @@ func loadlist(filterstring: String = "", filter = false):
       print("user")
       child.hide()
   var data = getlistdata()
-  
+
   for i in data.size():
     #For every level in the list data, create a button for it and load all the data
     var level = level_button.instantiate()
     var leveldata = getdata("res://Levels/" + str(data[i]) + ".json")
-    
+
     if not leveldata:
       print("level data could not be found!" + str(data[i]))
     var creatorstring: String
     print(data[i])
     if filter and leveldata["name"].erase(len(filterstring), len(leveldata["name"])).to_lower() == filterstring or not filter:
-      creatorstring = "" 
+      creatorstring = ""
       for creator in leveldata["creators"]:
         if creatorstring != "":
           creatorstring += ", "
@@ -145,7 +145,7 @@ func loadlist(filterstring: String = "", filter = false):
       if ResourceLoader.exists("res://Thumbnails/" + str(leveldata["name"]) + ".png"):
         level.get_node("Thumbnail").texture = load("res://Thumbnails/" + str(leveldata["name"]) + ".png")
       else:
-        level.get_node("Thumbnail").texture = getdata("res://Thumbnails/" + str(leveldata["name"]) + ".png")      
+        level.get_node("Thumbnail").texture = getdata("res://Thumbnails/" + str(leveldata["name"]) + ".png")
       level.get_node("Position").text = "#" + str(i + 1)
       if int(leveldata["rating"]) >= 0 and float(leveldata["rating"]) == round(float(leveldata["rating"])):
         level.get_node("Rating").text = ratings[int(leveldata["rating"])]
@@ -412,7 +412,7 @@ func loaduser(user: String, points: float, place: int):
       child.queue_free()
   for child in playerdesc.get_node("CreatedScroll").get_node("MarginContainer").get_node("Created").get_children():
       child.queue_free()
-      
+
   playerdesc.get_node("Name").text = user
   playerdesc.get_node("Points").text = str(points)
   playerdesc.get_node("Place").text = "#" + str(place)
@@ -428,7 +428,7 @@ func loaduser(user: String, points: float, place: int):
         if ResourceLoader.exists("res://Thumbnails/" + str(leveldata["name"]) + ".png"):
           level.get_node("Thumbnail").texture = load("res://Thumbnails/" + str(leveldata["name"]) + ".png")
         else:
-          level.get_node("Thumbnail").texture = getdata("res://Thumbnails/" + str(leveldata["name"]) + ".png")       
+          level.get_node("Thumbnail").texture = getdata("res://Thumbnails/" + str(leveldata["name"]) + ".png")
            #	else:
         #			print("could not load thumbnail of: " + level.get_node("Name").text)
         level.get_node("Position").text = "#" + str(list.find(i) + 1)
@@ -447,19 +447,19 @@ func loaduser(user: String, points: float, place: int):
           completedlevels += 1
           level.get_node("Name").text = str(i)
           level.get_node("Author").text = "+ " + str(calculatepoints(list.find(i) + 1, point_equation.selected))
-          level.get_node("Percentage").text = str(int(record["percent"])) + "%" 
+          level.get_node("Percentage").text = str(int(record["percent"])) + "%"
           level.levelname = i
           if ResourceLoader.exists("res://Thumbnails/" + str(leveldata["name"]) + ".png"):
             level.get_node("Thumbnail").texture = load("res://Thumbnails/" + str(leveldata["name"]) + ".png")
           else:
-            level.get_node("Thumbnail").texture = getdata("res://Thumbnails/" + str(leveldata["name"]) + ".png")    
+            level.get_node("Thumbnail").texture = getdata("res://Thumbnails/" + str(leveldata["name"]) + ".png")
           level.get_node("Position").text = "#" + str(list.find(i) + 1)
           if int(leveldata["rating"]) >= 0 and float(leveldata["rating"]) == round(float(leveldata["rating"])):
             level.get_node("Rating").text = ratings[int(leveldata["rating"])]
           else:
             level.get_node("Rating").text = "no star"
           playerdesc.get_node("CompletedScroll").get_node("MarginContainer").get_node("Completed").add_child(level)
-      
+
     for creator in leveldata["creators"]:
       if creator.to_lower() == user:
         var level = preload("res://level_button.tscn").instantiate()
@@ -490,7 +490,7 @@ func loaduser(user: String, points: float, place: int):
 func filterlist(filter: String):
   #For every child just hide or show based on the filter
   for i in get_children():
-    if i is not HTTPRequest:  
+    if i is not HTTPRequest:
       i.hide()
       if i.is_in_group("LevelButton") and what_is_being_loaded == "List":
         if "levelname" in i:
@@ -526,7 +526,7 @@ func calculatepoints(position_of_level, equation: int = 1, percentage = 100, min
     elif position_of_level > 55:
       #print(((54.147-(position_of_level+3.2))))
       score = 1.039035131 * ((185.7 * exp(-0.02715 * position_of_level)) + 14.84)
-    elif position_of_level > 35:    
+    elif position_of_level > 35:
       score = 1.0371139743 * ((212.61 * pow(1.036, (1 - position_of_level))) + 25.071)
     elif position_of_level > 20:
       score=((250 - 83.389) * pow(1.0099685,(2 - position_of_level)) - 31.152) * 1.0371139743
